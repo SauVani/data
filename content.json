@@ -1,0 +1,345 @@
+{
+  "site": {
+    "name": "Skillvana Bridge",
+    "tagline": "Where Learning Meets the Real World",
+    "description": "Turning students into industry-ready professionals. Skillvana offers professional Co-orporate training programs including Technical, Core, Business, Data Analytics, MBA's.",
+    "foundedYear": 2024,
+    "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSexWowx3dGiW00Sai66g_mEg7wxB-fhXis9oIHa-fWvsiwfOg/viewform?usp=sharing&ouid=100560585075112530558",
+    "social": {
+      "linkedin": "https://linkedin.com/company/Skillvan-Bridge",
+      "youtube": "https://youtube.com/@Skillvana-Bridge",
+      "instagram": "https://instagram.com/Skillvana-Bridge"
+    }
+  },
+  "navigation": [
+    {
+      "label": "About",
+      "href": "/#about"
+    },
+    {
+      "label": "Courses",
+      "href": "/#courses"
+    },
+    {
+      "label": "Why Us",
+      "href": "/#why-us"
+    },
+    {
+      "label": "Success Stories",
+      "href": "/#stories"
+    },
+    {
+      "label": "Founder",
+      "href": "/owner"
+    }
+  ],
+  "hero": {
+    "badge": "Campus to Corporate",
+    "headline": "Turning students into industry-ready professionals",
+    "subheadline": "Learn about employers directly from their employees gain real, unfiltered insights into workplace culture and real-time problem solving.",
+    "ctaPrimary": "Explore Courses",
+    "ctaSecondary": "Get in Touch",
+    "stats": [
+      {
+        "value": "1200+",
+        "label": "Students Trained"
+      },
+      {
+        "value": "25+",
+        "label": "Active Courses"
+      },
+      {
+        "value": "95%",
+        "label": "Placement Rate"
+      }
+    ],
+    "techStack": [
+      "Technical",
+      "Core",
+      "Managerial",
+      "Data"
+    ],
+    "floatingCards": [
+      {
+        "title": "Expert Trainers",
+        "description": "From top and specific companies",
+        "position": "top-left",
+        "delay": "0s"
+      },
+      {
+        "title": "Hands-on Projects",
+        "description": "Real-world experience",
+        "position": "bottom-right",
+        "delay": "0.2s"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Skillvana",
+    "description": "At Skillvana, we turn students into industry-ready professionals.  we help students land their dream jobs and help companies find the talent they need to thrive. Bridging the gap between campus and corporate, we build futures that work.",
+    "mission": "Skillvana’s mission is to make learning real,  empowering students to learn by doing, and helping companies discover talent that’s ready to perform from day one, We want a world where education meets execution, and ambition meets achievement..",
+    "sidebarTitle": "Proven Success",
+    "sidebarDescription": "With vision to transforms the future workforceover, we've transformed the careers of thousands of professionals across India and globally.",
+    "highlights": [
+      "Industry professionals as trainers",
+      "Hands-on, project-based learning",
+      "Career mentorship & guidance"
+    ],
+    "rolesWeCover": [
+      "Functional Managers",
+      "Technical Engineers",
+      "Data folks",
+      "Sales &  Marketing",
+      "Core Engineering",
+      "Operations"
+    ]
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Skillvana?",
+    "subtitle": "We stand out through our commitment to practical learning, expert instruction, and Best employees.",
+    "reasons": [
+      {
+        "icon": "Users",
+        "title": "Industry Professional Employees",
+        "description": "Learn from experienced professionals who work at leading companies with real-world expertise."
+      },
+      {
+        "icon": "Zap",
+        "title": "Hands-on Real Projects",
+        "description": "Build real technology in live sessions, Solve real time problems, Real time team management, Be in real corporate world."
+      },
+      {
+        "icon": "Target",
+        "title": "College Specific Corporates",
+        "description": "Gain upper hand in placements with learning from employees of coming employers for opportunities."
+      },
+      {
+        "icon": "Award",
+        "title": "100% Placement Guidance",
+        "description": "Resume reviews, interview preparation, and job placement assistance for all our graduates."
+      },
+      {
+        "icon": "BookOpen",
+        "title": "Certification of Completion",
+        "description": "Industry-recognized certificates that boost your credibility and job prospects."
+      },
+      {
+        "icon": "Briefcase",
+        "title": "Flexible Learning Schedules",
+        "description": "Choose between full-time immersion, weekends, or self-paced learning that fits your lifestyle."
+      }
+    ]
+  },
+  "courses": {
+    "title": "Our Training Programs",
+    "subtitle": "Choose from beginner to advanced courses, tailored for individuals and corporate groups.",
+    "corporateTitle": "Need Customized Corporate Training?",
+    "corporateDescription": "We offer tailored training programs for your team with flexible schedules and customized curriculum to meet your organizational needs.",
+    "corporateCta": "Request Corporate Training",
+    "items": [
+      {
+        "id": 1,
+        "title": "Finance/Bankers",
+        "description": "Master React basics, hooks, and component architecture. Build production-ready applications.",
+        "duration": "6 weeks",
+        "level": "Beginner",
+        "mode": "Online",
+        "students": 234
+      },
+      {
+        "id": 2,
+        "title": "Sales & Marketting",
+        "description": "Learn full-stack development with Next.js 14. Server components, API routes, and deployment.",
+        "duration": "8 weeks",
+        "level": "Intermediate",
+        "mode": "Hybrid",
+        "students": 189
+      },
+      {
+        "id": 3,
+        "title": "Technical Freshers",
+        "description": "Advanced TypeScript patterns, generics, and type systems for enterprise applications.",
+        "duration": "4 weeks",
+        "level": "Intermediate",
+        "mode": "Online",
+        "students": 156
+      },
+      {
+        "id": 4,
+        "title": "Technical Operations",
+        "description": "Docker, Kubernetes, AWS, and CI/CD pipelines. Deploy applications like a professional.",
+        "duration": "10 weeks",
+        "level": "Advanced",
+        "mode": "Online",
+        "students": 98
+      },
+      {
+        "id": 5,
+        "title": "Functional Managers",
+        "description": "Learn product strategy, user research, roadmap planning, and stakeholder management.",
+        "duration": "6 weeks",
+        "level": "Intermediate",
+        "mode": "Offline",
+        "students": 142
+      },
+      {
+        "id": 6,
+        "title": "Ops & Supplychain",
+        "description": "Python, Pandas, SQL, and data visualization. Turn data into actionable insights.",
+        "duration": "8 weeks",
+        "level": "Beginner",
+        "mode": "Online",
+        "students": 201
+      },
+      {
+        "id": 7,
+        "title": "Product Managers",
+        "description": "Design scalable systems. Learn distributed systems, microservices, and architectural patterns.",
+        "duration": "12 weeks",
+        "level": "Advanced",
+        "mode": "Hybrid",
+        "students": 87
+      },
+      {
+        "id": 8,
+        "title": "Core Engineering",
+        "description": "Introduction to machine learning, TensorFlow, and building AI-powered applications.",
+        "duration": "10 weeks",
+        "level": "Advanced",
+        "mode": "Online",
+        "students": 124
+      },
+      {
+        "id": 9,
+        "title": "Data Players",
+        "description": "Customized training for your team. Flexible schedules and tailored curriculum.",
+        "duration": "Custom",
+        "level": "Beginner",
+        "mode": "Offline",
+        "students": 450
+      }
+    ]
+  },
+  "statistics": {
+    "title": "Our Impact",
+    "subtitle": "Trusted by thousands of professionals and leading organizations worldwide.",
+    "items": [
+      {
+        "label": "Students Trained",
+        "value": 1200,
+        "suffix": "+"
+      },
+      {
+        "label": "Courses Offered",
+        "value": 25,
+        "suffix": "+"
+      },
+      {
+        "label": "Corporate Partners",
+        "value": 45,
+        "suffix": "+"
+      },
+      {
+        "label": "Years of Experience",
+        "value": 10,
+        "suffix": "+"
+      }
+    ]
+  },
+  "successStories": {
+    "title": "Success Stories",
+    "subtitle": "See how our graduates transformed their careers and achieved their goals.",
+    "items": [
+      {
+        "name": "Priya Sharma",
+        "role": "Senior Frontend Engineer",
+        "company": "Google",
+        "testimonial": "TechElite's React course transformed my career. The hands-on projects and mentorship were invaluable. I landed my dream job at Google 3 months after completing the course.",
+        "course": "React Fundamentals",
+        "avatar": "PS"
+      },
+      {
+        "name": "Arun Kumar",
+        "role": "Full Stack Developer",
+        "company": "Microsoft",
+        "testimonial": "The Next.js training was exceptional. The instructor had real production experience which made all the difference. Now building scalable applications at Microsoft.",
+        "course": "Next.js & Modern Web Development",
+        "avatar": "AK"
+      },
+      {
+        "name": "Sneha Patel",
+        "role": "DevOps Engineer",
+        "company": "Amazon",
+        "testimonial": "The DevOps course gave me exactly what I needed to transition from backend development. The AWS labs were incredibly practical and directly helped in my interviews.",
+        "course": "DevOps & Cloud Deployment",
+        "avatar": "SP"
+      },
+      {
+        "name": "Rajesh Gupta",
+        "role": "Product Manager",
+        "company": "Startup Founder",
+        "testimonial": "The Product Management course helped me understand user needs better. I applied the frameworks immediately and it helped me launch a successful SaaS product.",
+        "course": "Product Management for Tech",
+        "avatar": "RG"
+      },
+      {
+        "name": "Divya Nair",
+        "role": "Data Engineer",
+        "company": "Netflix",
+        "testimonial": "Exceptional instructors with real industry experience. The Python and SQL modules were comprehensive, and I was job-ready within weeks of completion.",
+        "course": "Data Analytics with Python",
+        "avatar": "DN"
+      },
+      {
+        "name": "Vikram Singh",
+        "role": "System Architect",
+        "company": "LinkedIn",
+        "testimonial": "The System Design course covered everything I needed. Complex concepts explained beautifully with real-world examples. Highly recommended for senior-level growth.",
+        "course": "System Design & Architecture",
+        "avatar": "VS"
+      }
+    ]
+  },
+  "footer": {
+    "brandDescription": "Empowering careers through industry-led IT training since 2014.",
+    "sections": {
+      "Company": [
+        "About Us",
+        "Courses",
+        "Success Stories",
+        "Contact"
+      ],
+      "Learn": [
+        "Beginner Courses",
+        "Intermediate Courses",
+        "Advanced Courses",
+        "Corporate Training"
+      ],
+      "Resources": [
+        "Blog",
+        "Documentation",
+        "FAQs",
+        "Support"
+      ],
+      "Legal": [
+        "Privacy Policy",
+        "Terms of Service",
+        "Code of Conduct",
+        "Cookies"
+      ]
+    }
+  },
+  "founder": {
+    "name": "Sumedh Mumbaikar",
+    "title": "Founder & Senior Product Manager",
+    "initials": "SM",
+    "bio": [
+      "Sumedh Mumbaikar, Founder of Skillvana, is an Electronics Engineer and MBA in Marketing with over four years of experience in the financial industry. His diverse background across technology and business sparked the idea for Skillvana — a platform that bridges the gap between campus and corporate. Driven by a passion for learning and innovation, Sumedh aims to empower students with real world skills while helping organizations discover industry ready talent.."
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/in/sumedh mumbaikar",
+      "twitter": "https://x.com/sumedh_mumbaikar"
+    },
+    "connectText": "Connect with Sumedh"
+  }
+}
